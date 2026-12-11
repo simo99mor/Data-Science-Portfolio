@@ -17,7 +17,7 @@ Can we predict private household electricity consumption for heating in Odense f
 | Source | Dataset | Scope | Resolution | Size |
 |---|---|---|---|---|
 | [Energi Data Service](https://www.energidataservice.dk/) (Energinet) | `PrivateConsumptionHeatingHour` | Odense Municipality (code 461), 2025 | Hourly | 17,520 rows (8,760 hours x 2 heating categories) |
-| DMI Open Data (Danish Meteorological Institute) | `mean_temp` and `mean_wind_speed`, station 06120 (Odense) | 2025 | Hourly | 8,760 rows per parameter |
+| [DMI](https://www.dmi.dk/friedata/dokumentation/climate-data)  (Danish Meteorological Institute) | `mean_temp` and `mean_wind_speed`, station 06120 (Odense) | 2025 | Hourly | 8,760 rows per parameter |
  
 Both datasets are retrieved directly from the public APIs; no API key is needed.
  
