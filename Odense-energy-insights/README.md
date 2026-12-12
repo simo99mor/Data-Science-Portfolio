@@ -96,7 +96,7 @@ Odense-energy-insights/
  
 1. Clone the repository and move into the project folder:
    ```
-   git clone https://github.com/<your-username>/Data-Science-Portfolio.git
+   git clone https://github.com/simo99mor/Data-Science-Portfolio.git
    cd Data-Science-Portfolio/Odense-energy-insights
    ```
 2. Install the dependencies: `pip install -r requirements.txt`
