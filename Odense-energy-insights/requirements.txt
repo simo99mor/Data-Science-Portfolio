@@ -1,3 +1,8 @@
 requests == 2.34.2
 pandas == 3.1.1
 pyarrow
+numpy
+matplotlib
+seaborn
+scikit-learn
+jupyter
